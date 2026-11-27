@@ -7,6 +7,7 @@ conform.setup({
     lua = { "stylua" },
     cpp = { "clang-format" },
     ocaml = { "ocamlformat" },
+    rust = { "rustfmt" },
   },
   formatters = {
     ocamlformat = {

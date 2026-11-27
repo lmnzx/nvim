@@ -1,7 +1,9 @@
 vim.lsp.enable({
-  "clangd",
+  -- "clangd",
+  "clice",
   "lua_ls",
-  "ocaml-lsp",
+  "ocaml_lsp",
+  "rust_analyzer"
 })
 
 vim.diagnostic.config({
