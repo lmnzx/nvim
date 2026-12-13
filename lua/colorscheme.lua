@@ -27,6 +27,7 @@ vim.api.nvim_create_autocmd("ColorScheme", {
       hl.bg = "#000000"
       vim.api.nvim_set_hl(0, g, hl)
     end
+    vim.api.nvim_set_hl(0, "FloatBorder", { fg = "#89b4fa", bg = "#000000" })
   end,
 })
 
